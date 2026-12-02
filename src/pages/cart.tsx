@@ -30,7 +30,7 @@ return (
 
       <div className="cart-layout">
 
-        {/* بخش محصولات */}
+    
         <section className="cart-products">
 
           <h2>محصولات سبد خرید</h2>
@@ -104,7 +104,7 @@ return (
 
         </section>
 
-        {/* خلاصه سفارش */}
+       
         <aside className="cart-summary">
 
           <h2>خلاصه سفارش</h2>
